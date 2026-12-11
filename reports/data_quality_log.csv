@@ -1,0 +1,8 @@
+issue,rule_applied,rows_affected
+whitespace_in_student_id,Trim leading and trailing whitespace from student_id in all inputs.,0
+invalid_marks,Coerce non-numeric marks to null and retain the student row.,0
+invalid_attendance,Coerce non-numeric attendance to null and retain the student row.,0
+absent_marks,Keep missing marks null and label the calculated grade PENDING.,2
+low_attendance,Flag attendance below 75 percent; retain all rows.,8
+unmatched_source_keys,Outer-join all files on student_id so unmatched records remain visible.,0
+grade_mismatch,Compare calculated grade with the hand-checked expected_grade.,0

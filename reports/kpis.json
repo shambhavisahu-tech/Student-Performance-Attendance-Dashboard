@@ -1,0 +1,11 @@
+{
+  "student_count": 20,
+  "marks_available_count": 18,
+  "absent_marks_count": 2,
+  "low_attendance_count": 8,
+  "pass_rate_pct": 88.89,
+  "topper_student_id": "S001",
+  "topper_marks": 95,
+  "grade_checks_passed": 20,
+  "grade_checks_total": 20
+}

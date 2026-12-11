@@ -1,0 +1,11 @@
+test_case,result,details
+test_attendance_breaks_equal_mark_ties,PASS,
+test_attendance_threshold_is_strictly_below_75,PASS,
+test_every_fact_row_has_a_dimension_row,PASS,
+test_fixed_seed_recreates_identical_raw_csvs,PASS,
+test_hand_checked_grades_match_for_all_students,PASS,
+test_no_duplicate_student_keys,PASS,
+test_python_marks_total_matches_sql_total,PASS,
+test_required_fields_are_present,PASS,
+test_seven_sql_results_are_exported,PASS,
+test_value_ranges_are_valid,PASS,
